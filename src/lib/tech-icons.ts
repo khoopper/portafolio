@@ -1,5 +1,8 @@
 import {
+  siAndroid,
   siCss,
+  siDart,
+  siFlutter,
   siGit,
   siGithub,
   siHtml5,
@@ -11,6 +14,7 @@ import {
   siPostgresql,
   siReact,
   siShadcnui,
+  siSqlite,
   siSupabase,
   siTailwindcss,
   siTypescript,
@@ -44,4 +48,8 @@ export const TECH_ICONS: Record<string, SimpleIcon> = {
   zod: siZod,
   nodedotjs: siNodedotjs,
   shadcnui: siShadcnui,
+  flutter: siFlutter,
+  dart: siDart,
+  sqlite: siSqlite,
+  android: siAndroid,
 };
