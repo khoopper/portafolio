@@ -36,7 +36,7 @@ export function Tracker() {
   const last = useRef<string | null>(null);
 
   useEffect(() => {
-    if (last.current === pathname || pathname.startsWith("/admin") || optedOut()) return;
+    if (last.current === pathname || pathname.startsWith("/admin") || pathname.startsWith("/carito/p/") || optedOut()) return;
     last.current = pathname;
     send("view", pathname);
   }, [pathname]);

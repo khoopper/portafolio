@@ -19,6 +19,7 @@ export default async function CaritoPrivacidad() {
       <ul>
         <li>Carito no tiene publicidad, no usa analítica ni rastreadores, no pide tu ubicación y no vende ni comparte tus datos con fines comerciales.</li>
         <li>El servidor de licencias guarda tu licencia, los equipos donde la usas y una copia de tus playlists y favoritas.</li>
+        <li>Si compartes una playlist, su nombre, tu nombre de perfil, las carátulas y la lista de canciones quedan un año bajo un código al azar: quien tenga el enlace puede verlas.</li>
         <li>Para buscar y reproducir música, tu equipo se conecta directamente con servicios de terceros (sección 4).</li>
         <li>Puedes pedir una copia de tus datos o que se borren escribiendo a {mail}.</li>
       </ul>

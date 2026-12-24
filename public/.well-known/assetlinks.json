@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.audiocore.hifi",
+      "sha256_cert_fingerprints": [
+        "51:03:4D:13:63:21:B5:4C:38:E0:8C:C2:9E:64:18:60:0C:85:CB:0C:E9:E0:2A:9E:33:5F:85:A7:A2:C8:46:3C"
+      ]
+    }
+  }
+]
