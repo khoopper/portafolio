@@ -39,7 +39,7 @@ type View = "choose" | "custom";
 
 /**
  * Privacy setup, styled after the Windows 7 first-run wizard. Opens by itself until the visitor
- * chooses (never on the legal pages, so they can be read first, nor in /admin); reopens from the
+ * chooses (never on the legal pages, so they can be read first, nor in /admin, nor over a playlist shared from Carito Music); reopens from the
  * tray shield or the Start menu. The three answers carry equal weight, and closing the window
  * counts as the recommended setting (nothing optional is ever loaded by default).
  */
@@ -52,7 +52,7 @@ export function PrivacyCenter() {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
 
-  const quiet = pathname.startsWith("/legal") || pathname.startsWith("/admin");
+  const quiet = ["/legal", "/admin", "/carito/p/"].some((quietPath) => pathname.startsWith(quietPath));
   const open = manualOpen || (consent === null && !quiet);
 
   useEffect(
